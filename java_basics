@@ -1,0 +1,2 @@
+java -version //it is used for the version checking
+javac --version //it is used for the compiler version checking.
